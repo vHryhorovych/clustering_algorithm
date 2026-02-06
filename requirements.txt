@@ -1,0 +1,9 @@
+ipython==9.8.0
+joblib==1.5.2
+matplotlib==3.10.8
+numba==0.63.1
+numpy==2.4.2
+pandas==3.0.0
+scikit_learn==1.8.0
+scipy==1.17.0
+tqdm==4.67.1
